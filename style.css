@@ -1,11 +1,11 @@
 
 h1{
-    color:aqua;
+    color:orange;
     font-family: cursive;
 }
 #pagina{
-    color:lightgray;
-    background-color: aquamarine;
+    color:black;
+    background-color: orangered;
     font-weight: 300;
     font-family: cursive;
 }
@@ -23,4 +23,20 @@ h1{
     background-color: orange;
     color: blueviolet;
     font-family: Impact;
+}
+body{
+    text-align: center;
+    background-color: #111;
+    color: white;
+}
+img{
+    width: 200px;
+    border-radius: 10px;
+}
+button{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
 }
